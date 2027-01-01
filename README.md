@@ -71,14 +71,14 @@ Software developer in the mechanical engineering sector, specialising in **simul
 ## 📊 GitHub Stats
 
 <div align="center">
-
+  
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended-fabiveloper.vercel.app/api?username=fabiveloper&hide=contribs&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=FFFFFF&hide_border=true" />
-  <img align="top" src="https://github-stats-extended-fabiveloper.vercel.app/api?username=fabiveloper&hide=contribs&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&theme=vue&hide_border=true" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended-fabiveloper.vercel.app/api?username=fabiveloper&hide=contribs&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=39D353&icon_color=39D353&text_color=FFFFFF&hide_border=true&v=2" />
+  <img align="top" src="https://github-stats-extended-fabiveloper.vercel.app/api?username=fabiveloper&hide=contribs&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&theme=vue&hide_border=true&v=2" alt="GitHub Stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended-fabiveloper.vercel.app/api/top-langs?username=fabiveloper&layout=compact&langs_count=6&bg_color=0D1117&title_color=39D353&text_color=FFFFFF&hide_border=true" />
-  <img align="top" src="https://github-stats-extended-fabiveloper.vercel.app/api/top-langs?username=fabiveloper&layout=compact&langs_count=6&theme=vue&hide_border=true" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended-fabiveloper.vercel.app/api/top-langs?username=fabiveloper&layout=compact&langs_count=6&bg_color=0D1117&title_color=39D353&text_color=FFFFFF&hide_border=true&v=2" />
+  <img align="top" src="https://github-stats-extended-fabiveloper.vercel.app/api/top-langs?username=fabiveloper&layout=compact&langs_count=6&theme=vue&hide_border=true&v=2" alt="Top Languages" />
 </picture>
 
 <picture>
